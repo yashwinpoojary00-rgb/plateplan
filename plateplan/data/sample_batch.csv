@@ -1,0 +1,11 @@
+service_id,expected_attendance,preorders,weekday,menu,event,weather
+LUNCH-20260209,194,18,Monday,Chapati Meal,No,Rain
+LUNCH-20260210,279,29,Tuesday,Rice Meal,Yes,Clear
+LUNCH-20260211,238,26,Wednesday,Chapati Meal,No,Clear
+LUNCH-20260212,124,36,Thursday,Biryani,No,Clear
+LUNCH-20260213,276,33,Friday,Rice Meal,Yes,Clear
+LUNCH-20260216,119,20,Monday,Chapati Meal,No,Rain
+LUNCH-20260217,200,18,Tuesday,Chapati Meal,No,Rain
+LUNCH-20260218,254,66,Wednesday,Biryani,No,Clear
+LUNCH-20260219,210,24,Thursday,Chapati Meal,No,Rain
+LUNCH-20260220,147,40,Friday,Biryani,No,Clear

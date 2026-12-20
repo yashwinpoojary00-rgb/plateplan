@@ -1,0 +1,27 @@
+{
+  "model": "Ridge",
+  "buffer": 5,
+  "validation_mae": {
+    "Median baseline": 26.136363636363637,
+    "Ridge": 9.154337789183213,
+    "Random forest": 10.221010081692285,
+    "Gradient boosting": 10.994795602293523
+  },
+  "test_mae": 10.739009976718918,
+  "test_rmse": 13.120956663406721,
+  "test_days": 110,
+  "selected_policy": {
+    "leftover_portions": 866,
+    "short_portions": 369,
+    "shortage_days": 43,
+    "at_capacity_days": 0,
+    "cost": 1973
+  },
+  "zero_buffer": {
+    "leftover_portions": 562,
+    "short_portions": 615,
+    "shortage_days": 55,
+    "at_capacity_days": 0,
+    "cost": 2407
+  }
+}
